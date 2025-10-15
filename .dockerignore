@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+.pytest_cache/
+
+# Environment variables
+.env
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data directories - exclude actual data, keep structure
+pdfs/*.pdf
+data/markdown/*.md
+data/weaviate_data/*
+
+# Keep directory structure with .gitkeep files
+!pdfs/.gitkeep
+!data/markdown/.gitkeep
+!data/weaviate_data/.gitkeep
+
+# Student scripts - include templates, exclude completed work
+# (Uncomment if you want to exclude student solutions)
+# scripts/convert_pdfs.py
+# scripts/create_embeddings.py
+# scripts/ingest_to_weaviate.py
+# scripts/query.py
+
+# Example/reference implementations (if provided)
+scripts/*_EXAMPLE.py
+scripts/*_SOLUTION.py
+scripts/*_REFERENCE.py
+
+# Docker volumes
+volumes/
+
+# Logs
+*.log
