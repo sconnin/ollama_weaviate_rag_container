@@ -2,7 +2,7 @@
 
 A containerized Retrieval-Augmented Generation (RAG) system using Weaviate vector database, Ollama for local LLM inference (Mistral 7B), and Docling for document processing.
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Overview](#overview)
 - [System Requirements](#system-requirements)
@@ -16,7 +16,7 @@ A containerized Retrieval-Augmented Generation (RAG) system using Weaviate vecto
 
 ---
 
-## 🎯 Overview
+## Overview
 
 This project provides a complete RAG (Retrieval-Augmented Generation) pipeline for working with PDF documents. The system:
 
@@ -39,7 +39,7 @@ This project provides a complete RAG (Retrieval-Augmented Generation) pipeline f
 
 ---
 
-## 💻 System Requirements
+## System Requirements
 
 ### Minimum Requirements
 
@@ -52,7 +52,7 @@ This project provides a complete RAG (Retrieval-Augmented Generation) pipeline f
 | **OS** | Windows 10/11, macOS 11+, or Linux |
 | **Internet** | Required for initial setup and model downloads |
 
-⚠️ **IMPORTANT: Configure Docker Memory**
+**IMPORTANT: Configure Docker Memory**
 
 Docker Desktop must be configured to use at least 8GB of RAM:
 
@@ -78,7 +78,7 @@ Docker Desktop must be configured to use at least 8GB of RAM:
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 The application runs as three interconnected Docker containers:
 
@@ -106,7 +106,7 @@ The application runs as three interconnected Docker containers:
 
 ---
 
-## 📥 Installation
+## Installation
 
 ### Step 1: Install Docker Desktop
 
@@ -160,7 +160,7 @@ local-rag/
 
 ---
 
-## 🚀 Quick Start
+## Start Up
 
 ### First-Time Setup (One-Time Only)
 
@@ -200,7 +200,7 @@ docker-compose down -v
 
 ---
 
-## 📝 Assignment Workflow
+## Assignment Workflow
 
 ### Overview
 
@@ -271,7 +271,7 @@ docker-compose run --rm rag_app python scripts/create_embeddings.py
 
 **What to implement**:
 - Read Markdown files
-- Chunk text (recommended: 1000 chars, 200 overlap)
+- Chunk text (recommended start: 1000 chars, 200 overlap)
 - Generate embeddings using Ollama
 - Save embeddings with metadata
 
@@ -314,7 +314,7 @@ docker-compose run --rm rag_app python scripts/query.py "Explain neural networks
 
 ---
 
-## 📖 Detailed Usage
+## Detailed Usage
 
 ### Working with Docker Compose
 
@@ -457,7 +457,7 @@ Available environment variables (set in docker-compose.yml):
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Issue: Services Won't Start
 
@@ -621,7 +621,7 @@ If you encounter issues not covered here:
 
 ---
 
-## ❓ FAQ
+## FAQ
 
 ### General Questions
 
@@ -703,7 +703,7 @@ client.close()
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 ### Documentation
 
@@ -792,7 +792,7 @@ docker-compose run --rm rag_app head -n 20 /workspace/data/markdown/your-file.md
 
 ---
 
-## 🤝 Support
+## Support
 
 If you need help:
 1. Review the Troubleshooting section
@@ -802,4 +802,4 @@ If you need help:
 
 ---
 
-**Good luck with your assignment! 🚀**
+
